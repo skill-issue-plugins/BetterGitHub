@@ -19,3 +19,7 @@ The temporary installation lasts until the browser restarts. The extension start
 - `styles.css` styles the shortcuts.
 
 Firefox and Zen load the scripts in the order listed in `manifest.json`. After editing, click **Reload** in `about:debugging` and refresh GitHub.
+
+## License
+
+The BetterGitHub extension source code is licensed under the [Mozilla Public License, version 2.0](LICENSE).
