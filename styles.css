@@ -1,0 +1,170 @@
+[data-better-github-original], .better-github [hidden] {
+    display: none !important;
+}
+
+.better-github {
+    padding: 8px;
+}
+
+.better-github .bg-header,
+.better-github .bg-row,
+.better-github .bg-link,
+.better-github .bg-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.better-github .bg-header {
+    margin-bottom: 6px;
+}
+
+.better-github .bg-row {
+    min-height: 28px;
+    margin: 4px 0;
+}
+
+.better-github .bg-link {
+    flex: 1;
+    min-width: 0;
+    color: inherit;
+}
+
+.better-github .bg-link span {
+    overflow-wrap: anywhere;
+}
+
+.better-github .bg-link img {
+    flex: none;
+    border-radius: 50%;
+}
+
+.better-github .bg-controls {
+    flex: none;
+    gap: 4px;
+}
+
+.better-github ul {
+    margin: 0 0 8px;
+    padding: 0;
+    list-style: none;
+}
+
+.better-github .bg-stars {
+    max-height: 20rem;
+    overflow: auto;
+    padding: 4px;
+}
+
+.better-github .bg-status {
+    margin: 4px 0;
+    font-size: 12px;
+}
+
+.better-github hr {
+    margin: 12px 0;
+    border: 0;
+    border-top: 1px solid var(--borderColor-default, #8888);
+}
+
+.better-github input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 4px 6px;
+    color: inherit;
+    background: transparent;
+    border: 1px solid var(--borderColor-default, #8888);
+    border-radius: 5px;
+}
+
+.better-github .bg-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    padding: 4px 0;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+}
+
+.better-github .bg-toggle::before {
+    content: "";
+    box-sizing: border-box;
+    width: 7px;
+    height: 7px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(-45deg);
+    transition: transform 220ms ease;
+}
+
+.better-github .bg-toggle[aria-expanded="true"]::before {
+    transform: rotate(45deg);
+}
+
+.better-github .bg-button {
+    --glow: #3fb95068;
+    --ring: linear-gradient(145deg, #a5e8b3, #3fb950 48%, #226934);
+    position: relative;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    flex: none;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    color: #f0f3f6;
+    background: #0c0e12;
+    border: 1px solid #6e768166;
+    border-radius: 7px;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    transition: box-shadow 320ms ease, border-color 320ms ease;
+}
+
+.better-github .bg-button[data-action="remove"] {
+    --glow: #f8514968;
+    --ring: linear-gradient(145deg, #ffc1ba, #f85149 48%, #a12621);
+}
+
+.better-github .bg-button::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    padding: 1px;
+    border-radius: inherit;
+    background: var(--ring);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 320ms ease;
+}
+
+.better-github .bg-button:is(:hover, :focus-visible):enabled {
+    border-color: transparent;
+    box-shadow: 0 0 8px var(--glow);
+}
+
+.better-github .bg-button:is(:hover, :focus-visible):enabled::before {
+    opacity: 1;
+}
+
+.better-github .bg-button:disabled {
+    opacity: .35;
+    cursor: default;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .better-github .bg-toggle::before,
+    .better-github .bg-button,
+    .better-github .bg-button::before {
+        transition: none;
+    }
+}
